@@ -8,10 +8,11 @@
 	<style>
 		:root {
 			--blue: #5b8fbe;
-			--blue-light: #dfeaf6;
 			--blue-border: #7ea3c7;
-			--text: #111;
-			--link-red: #8f1f1f;
+			--header-top: #f3f7fc;
+			--header-bottom: #d5e3f2;
+			--link-red: #8b1e1e;
+			--resource-blue: #7fa8cf;
 		}
 
 		* {
@@ -21,105 +22,114 @@
 		body {
 			margin: 0;
 			font-family: Arial, Helvetica, sans-serif;
-			color: var(--text);
-			background: #ffffff;
+			background: #fff;
+			color: #111;
 			border: 6px solid var(--blue);
 		}
 
 		header {
 			display: flex;
 			align-items: center;
-			gap: 1.25rem;
-			padding: 1.5rem 1.75rem;
-			background: linear-gradient(to bottom, #f2f6fb 0%, #d9e6f4 100%);
+			gap: 1.35rem;
+			padding: 1.5rem 1.75rem 1.6rem;
+			background: linear-gradient(to bottom, var(--header-top), var(--header-bottom));
 			border-bottom: 3px solid var(--blue-border);
 		}
 
 		header img {
-			width: 90px;
+			width: 88px;
 			height: auto;
+			flex: 0 0 auto;
 		}
 
 		header h1 {
 			margin: 0;
-			font-size: 3rem;
-			line-height: 1;
+			font-size: 3.2rem;
 			font-style: italic;
+			line-height: 1;
+			font-weight: 700;
 			color: #2f6faa;
 		}
 
 		header h2 {
-			margin: 0.35rem 0 0;
-			font-size: 1.6rem;
+			margin: 0.45rem 0 0;
+			font-size: 1.7rem;
 			font-weight: 700;
 			color: #000;
 		}
 
 		main {
-			padding: 1.75rem 2rem 2.25rem;
+			padding: 1.6rem 1.8rem 2.2rem;
 		}
 
 		section {
-			max-width: 980px;
+			max-width: 1100px;
 		}
 
 		section > h2 {
-			font-size: 3rem;
-			margin: 0 0 1rem;
+			margin: 0 0 0.85rem;
+			font-size: 2.35rem;
+			font-weight: 700;
+		}
+
+		section > p,
+		blockquote p,
+		aside li {
+			font-size: 1rem;
+			line-height: 1.38;
 		}
 
 		p {
-			font-size: 1.15rem;
-			line-height: 1.45;
 			margin: 0 0 1rem;
 		}
 
-		section > p:first-of-type {
-			margin-bottom: 1.5rem;
+		blockquote {
+			margin: 0.15rem 0 1.6rem 2rem;
+		}
+
+		blockquote p {
+			margin: 0;
+		}
+
+		.offer-title {
+			margin-top: 1.9rem;
+			margin-bottom: 1rem;
+			font-size: 2.2rem;
 		}
 
 		h3 {
-			margin: 1.7rem 0 0.45rem;
-			font-size: 1.3rem;
+			margin: 1.45rem 0 0.35rem;
+			font-size: 1.1rem;
+			font-weight: 700;
 		}
 
 		h3 a {
 			color: var(--link-red);
 			text-decoration: underline;
-			font-weight: 700;
-		}
-
-		blockquote {
-			margin: 0.35rem 0 1.8rem 2rem;
-		}
-
-		blockquote p {
-			font-size: 1.2rem;
-			margin: 0;
 		}
 
 		aside {
-			margin-top: 2.5rem;
-			border: 4px solid #8fb1d1;
-			border-radius: 28px;
-			padding: 1rem 1.8rem 1.4rem;
+			margin-top: 2.2rem;
 			max-width: 820px;
+			padding: 1rem 1.8rem 1.3rem;
+			border: 4px solid var(--resource-blue);
+			border-radius: 32px;
 		}
 
 		aside h2 {
-			margin: 0 0 0.8rem;
-			font-size: 2.2rem;
-			color: #8f1f1f;
+			margin: 0 0 0.9rem;
+			font-size: 1.55rem;
+			font-weight: 700;
+			color: var(--link-red);
 		}
 
 		aside ul {
 			margin: 0;
-			padding-left: 1.75rem;
+			padding-left: 1.55rem;
 		}
 
 		aside li {
-			margin: 0.65rem 0;
-			font-size: 1.15rem;
+			margin: 0.55rem 0;
 		}
 
 		aside a {
@@ -131,12 +141,11 @@
 			background: var(--blue);
 			color: #fff;
 			text-align: center;
-			padding: 1rem;
-			font-size: 1.1rem;
+			padding: 1rem 0;
+			font-size: 1rem;
 		}
 	</style>
 </head>
-
 <body>
 	<header>
 		<img src="shape_up_logo.png" alt="Shape Up! logo">
@@ -145,24 +154,30 @@
 			<h2>Find the best fit for you</h2>
 		</div>
 	</header>
+
 	<main>
 		<section>
 			<h2>Get ready to Shape Up!</h2>
-			<p>How many times have you started a new workout routine or diet? And how many times has it failed to give you the results you want? Now, with the help of this site, you can learn about the exercises and diet that work best for you. We offer personalized programs as well as access to several health and dieting tools. So don’t wait! Get started looking and feeling better today.</p>
+			<p>How many times have you started a new workout routine or diet? And how many times has it failed to give you the results you want? Now, with the help of this site, you can learn about the exercises and diet that work best for you. We offer personalized programs as well as access to several health and dieting tools. So don't wait! Get started looking and feeling better today.</p>
 			<p>As fitness expert Amanda Russell said:</p>
 			<blockquote>
-				<p>Fitness is about so much more than exercise. It’s a catalyst for positive change, and it affects every aspect of your life.</p>
+				<p>Fitness is about so much more than exercise. It's a catalyst for positive change, and it affects every aspect of your life.</p>
 			</blockquote>
-			<h2>What we offer</h2>
+
+			<h2 class="offer-title">What we offer</h2>
 			<h3><a href="strength/strength.html">Build strong muscles</a></h3>
 			<p>Tired of being tired? Strength training can help you manage or lose weight and increase your metabolism to help you burn more calories. It can also increase bone density and reduce the risk of osteoporosis.</p>
+
 			<h3><a href="cardio/cardio.html">Get your heart rate up</a></h3>
 			<p>Want to lose weight? Cardiovascular exercise burns calories and improves overall health. It can reduce belly fat, promote brain growth, prevent stress, and help you focus.</p>
+
 			<h3><a href="stress/stress.html">Relax</a></h3>
 			<p>Stressed out? Stress can weaken the immune system and cause high blood pressure, fatigue, depression, anxiety, and even heart disease. Learn ways to manage and reduce stress.</p>
+
 			<h3><a href="diet/diet.html">Eat what's right for you</a></h3>
 			<p>Are you really what you eat? Lose weight, gain weight, or just feel great! Maintaining a healthy diet is probably the most important thing you can do to promote overall health.</p>
 		</section>
+
 		<aside>
 			<h2>Additional resources</h2>
 			<ul>
@@ -174,6 +189,7 @@
 			</ul>
 		</aside>
 	</main>
+
 	<footer>
 		<p>&copy; Shape Up!</p>
 	</footer>
